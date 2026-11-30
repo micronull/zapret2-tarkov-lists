@@ -2,7 +2,6 @@ amazon.com
 battlestategames.com
 challenges.cloudflare.com
 escapefromtarkov.com
-escapefromtarkov.ru
 gw-pve.eft.tarkov.com
 gw-pvp.eft.tarkov.com
 gw.prod.arena.tarkov.com
